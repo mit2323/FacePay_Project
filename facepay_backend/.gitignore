@@ -1,0 +1,13 @@
+# Python & Environment
+venv/
+env/
+__pycache__/
+*.pyc
+.env
+
+# AI Temporary Files
+*.jpg
+*.png
+
+# DeepFace Weights (prevents uploading massive AI models if stored locally)
+.deepface/
